@@ -13,7 +13,7 @@ Clearance runs entirely on Atlassian's Forge platform. It has no servers of its 
 When someone on your site asks Clearance about a release, it reads, as that person and only with their permissions:
 
 - Jira issues, versions, sprints and their history;
-- pull requests, commits, builds and deployments linked to those issues, from Atlassian's Teamwork Graph;
+- pull requests, commits, builds and deployments linked to those issues, from Atlassian's Teamwork Graph, or from Jira's development information when Teamwork Graph has none;
 - Confluence pages that look like release notes for the version.
 
 ## What Clearance stores
