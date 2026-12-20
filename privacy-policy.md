@@ -2,7 +2,7 @@
 
 _Last updated: December 2026_
 
-This policy covers **Clearance: Release Go/No-Go for Jira** ("Clearance"), an app for Atlassian cloud products published by Bhargav Rachagiri ("we").
+This policy covers **Clearance: Release Go/No-Go for Jira** ("Clearance"), an app for Atlassian cloud products published by Clearance ("we"), its Atlassian Marketplace partner.
 
 ## Summary
 
